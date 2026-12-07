@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M&amp;P Concept Marcenaria | Móveis planejados sob medida</title>
+  <meta name="description" content="Móveis planejados que aproveitam cada milímetro do seu espaço. Projeto e execução sob medida em São Paulo.">
+  <meta property="og:title" content="M&amp;P Concept Marcenaria">
+  <meta property="og:description" content="Móveis planejados que aproveitam cada milímetro do seu espaço. Projeto e execução sob medida.">
+  <meta property="og:url" content="https://mepconceptmarcenaria.com.br/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1c1a17">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1a17'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='24' fill='%23c9a26b' text-anchor='middle'%3EM%26amp;P%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #1c1a17;
+      --bg-2: #24211d;
+      --ink: #f2ece3;
+      --muted: #b3a998;
+      --wood: #c9a26b;
+      --line: rgba(201, 162, 107, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(201,162,107,0.10), transparent 60%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.012) 0 2px, transparent 2px 9px),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 28px 40px;
+    }
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 56px;
+    }
+    .monogram {
+      width: 56px; height: 56px;
+      border: 1px solid var(--wood);
+      display: grid; place-items: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      letter-spacing: 0.02em;
+      color: var(--wood);
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+    }
+    .brand small {
+      display: block;
+      font-family: inherit;
+      font-size: 11px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .tag {
+      font-size: 12px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--wood);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      margin-bottom: 24px;
+    }
+    h1 em { font-style: italic; color: var(--wood); }
+    .lead {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--muted);
+      max-width: 34em;
+      margin-bottom: 44px;
+    }
+    .rule {
+      height: 1px;
+      background: linear-gradient(90deg, var(--line), transparent);
+      margin-bottom: 32px;
+    }
+    .soon {
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      font-size: 15px;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: var(--bg-2);
+      transition: border-color .2s, background .2s;
+    }
+    .btn:hover, .btn:focus-visible { border-color: var(--wood); background: #2b2722; outline: none; }
+    .btn.primary { background: var(--wood); color: #1c1a17; border-color: var(--wood); font-weight: 600; }
+    .btn.primary:hover, .btn.primary:focus-visible { background: #d6b27e; }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+    footer {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 28px 36px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    @media (max-width: 520px) {
+      main { padding-top: 48px; }
+      .mark { margin-bottom: 40px; }
+      .lead { font-size: 16px; }
+      .btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-label="M&amp;P Concept Marcenaria">
+      <div class="monogram" aria-hidden="true">M&amp;P</div>
+      <div class="brand">Concept<small>Marcenaria</small></div>
+    </div>
+
+    <p class="tag">Estúdio de marcenaria sob medida</p>
+    <h1>Móveis planejados que aproveitam <em>cada milímetro</em> do seu espaço.</h1>
+    <p class="lead">Projeto e execução sob medida, do primeiro desenho à instalação. São Paulo.</p>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <p class="soon">Nosso site está em construção. Enquanto isso, fale com a gente:</p>
+    <div class="actions">
+      <a class="btn primary" href="https://www.instagram.com/mepconcept.marcenaria/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        @mepconcept.marcenaria
+      </a>
+      <a class="btn" href="mailto:mepconcept.marcenaria@gmail.com?subject=Or%C3%A7amento">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        mepconcept.marcenaria@gmail.com
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 M&amp;P Concept Marcenaria</span>
+    <span>São Paulo, SP</span>
+  </footer>
+</body>
+</html>
